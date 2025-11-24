@@ -18,3 +18,7 @@ callee_filter = false
 # [contracts.counter]
 # path = "contracts/counter.clar"
 # depends_on = []
+
+[contracts.dao-governance]
+path = "contracts/dao-governance.clar"
+depends_on = []
